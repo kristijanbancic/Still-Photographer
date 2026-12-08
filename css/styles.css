@@ -532,6 +532,10 @@ body {
     margin-left: 0px;
     margin-right: 0px;
 }
+.batana {
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, sans-serif;
+}
+
 
 }
 
@@ -908,6 +912,10 @@ body {
     margin-left: 0px;
     margin-right: 0px;
 }
+.batana {
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, sans-serif;
+}
+
 
 
 
@@ -1250,10 +1258,8 @@ body {
 	overflow-x: visible;
 }
 .elfsight-app-31c826ba-40d8-4714-a962-758ffe8eaf15 {
-    margin-top: 50px;
-    margin-left: 0px;
+    margin-top: 100px;
     padding-right: 0px;
-    margin-right: 0px;
     overflow-x: visible;
 }
 .elfsight-app-dceae2c3-adc4-4c5e-9a85-8190ddc404c2 {
@@ -1368,6 +1374,11 @@ body {
     height: 515px;
     width: 20%;
 	}
+.batana {
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, sans-serif;
+}
+
+
 
 
 
@@ -14141,6 +14152,13 @@ body {
 	.sectionRight {
 		margin-bottom: 60px;
 	}
+.batana {
+    font-size: x-large;
+    margin-left: 10px;
+    margin-right: 10px;
+    text-align: center;
+}
+
 
 }
 
@@ -14888,6 +14906,13 @@ body {
     margin-left: -20px;
     margin-top: -20px;
 }
+.batana {
+    font-size: x-large;
+    margin-left: 10px;
+    margin-right: 10px;
+    text-align: center;
+}
+
 
 }
 
@@ -15058,6 +15083,13 @@ body {
 		margin-top: 0px;
 		padding-top: 30px;
 	}
+.batana {
+    font-size: x-large;
+    margin-left: 10px;
+    margin-right: 10px;
+    text-align: center;
+}
+
 
 }
 
@@ -16884,6 +16916,17 @@ body {
     font-size: x-large;
     margin-left: -50px;
 }
+.batana {
+    font-size: x-large;
+    margin-left: 10px;
+    margin-right: 10px;
+    text-align: center;
+}
+.elfsight-app-31c826ba-40d8-4714-a962-758ffe8eaf15 {
+    margin-top: 100px;
+}
+
+
 
 
 }
@@ -17537,6 +17580,13 @@ body {
 .container-fluid .navbar-header .navbar-brand {
     margin-top: 0px;
 	}
+.batana {
+    font-size: x-large;
+    margin-left: 10px;
+    margin-right: 10px;
+    text-align: center;
+}
+
 
 
 }
@@ -17562,6 +17612,18 @@ body {
 		margin-bottom: -5px;
 		cursor: pointer;
 	}
+.elfsight-app-31c826ba-40d8-4714-a962-758ffe8eaf15 {
+    margin-top: 100px;
+}
+.batana {
+    font-size: x-large;
+    margin-left: 10px;
+    margin-right: 10px;
+    text-align: center;
+}
+
+
+
 }
 
 @media (max-width:375px) and (max-height:812px) {
@@ -21410,5 +21472,9 @@ p {
     text-align: center;
     margin-top: -140px;
 	}
+.elfsight-app-31c826ba-40d8-4714-a962-758ffe8eaf15 {
+    margin-top: 150px;
+}
+
 
 }
